@@ -1,0 +1,343 @@
+2025-11-12 16:48:27,577 - INFO - ======================================================================
+2025-11-12 16:48:27,577 - INFO - ChefBot Recipe Scraper - Starting
+2025-11-12 16:48:27,577 - INFO - ======================================================================
+2025-11-12 16:48:27,577 - INFO - Fetching category page: https://www.allrecipes.com/recipes/79/desserts/
+2025-11-12 16:48:28,421 - INFO - Found 327 total links on page
+2025-11-12 16:48:28,422 - INFO - Successfully extracted 1 recipe URLs
+2025-11-12 16:48:28,422 - INFO - Sample URLs:
+2025-11-12 16:48:28,422 - INFO -   - https://www.allrecipes.com/recipe/84857/ono-butter-mochi/
+2025-11-12 16:48:28,422 - INFO - 
+Found 1 recipes to scrape
+2025-11-12 16:48:28,423 - INFO - ======================================================================
+2025-11-12 16:48:28,423 - INFO - 
+[1/1] Processing recipe...
+2025-11-12 16:48:28,423 - INFO - Scraping: https://www.allrecipes.com/recipe/84857/ono-butter-mochi/
+2025-11-12 16:48:29,058 - INFO -   Title: Hawaiian Butter Mochi
+2025-11-12 16:48:29,076 - INFO -   Found 8 ingredients
+2025-11-12 16:48:29,084 - INFO -   Found 4 instruction steps
+2025-11-12 16:48:29,093 - INFO -   ✓ Successfully scraped: Hawaiian Butter Mochi
+2025-11-12 16:48:29,094 - INFO - 
+======================================================================
+2025-11-12 16:48:29,094 - INFO - Scraping Complete - Summary
+2025-11-12 16:48:29,094 - INFO - ======================================================================
+2025-11-12 16:48:29,094 - INFO - Total recipes attempted: 1
+2025-11-12 16:48:29,094 - INFO - Successfully scraped: 1
+2025-11-12 16:48:29,094 - INFO - Failed: 0
+2025-11-12 16:48:29,094 - INFO - ======================================================================
+2025-11-12 16:48:29,094 - INFO - 
+✓ Data saved to recipes_data.json
+2025-11-12 16:48:29,095 - INFO -   Total recipes: 1
+2025-11-12 16:48:29,095 - INFO - 
+======================================================================
+2025-11-12 16:48:29,095 - INFO - Statistics
+2025-11-12 16:48:29,095 - INFO - ======================================================================
+2025-11-12 16:48:29,095 - INFO - Total recipes: 1
+2025-11-12 16:48:29,095 - INFO - Average ingredients per recipe: 8.0
+2025-11-12 16:48:29,095 - INFO - Average instruction steps: 4.0
+2025-11-12 16:48:29,095 - INFO - Recipes with time info: 0
+2025-11-12 16:48:29,095 - INFO - ======================================================================
+2025-11-12 16:51:43,861 - INFO - ======================================================================
+2025-11-12 16:51:43,861 - INFO - ChefBot Recipe Scraper - Starting
+2025-11-12 16:51:43,862 - INFO - ======================================================================
+2025-11-12 16:51:43,862 - INFO - Fetching category page: https://www.allrecipes.com/recipes/79/desserts/
+2025-11-12 16:51:44,725 - INFO - Found 327 total links on page
+2025-11-12 16:51:44,725 - INFO - Successfully extracted 1 recipe URLs
+2025-11-12 16:51:44,726 - INFO - Sample URLs:
+2025-11-12 16:51:44,726 - INFO -   - https://www.allrecipes.com/recipe/84857/ono-butter-mochi/
+2025-11-12 16:51:44,726 - INFO - 
+Found 1 recipes to scrape
+2025-11-12 16:51:44,726 - INFO - ======================================================================
+2025-11-12 16:51:44,726 - INFO - 
+[1/1] Processing recipe...
+2025-11-12 16:51:44,726 - INFO - Scraping: https://www.allrecipes.com/recipe/84857/ono-butter-mochi/
+2025-11-12 16:51:45,353 - INFO -   Title: Hawaiian Butter Mochi
+2025-11-12 16:51:45,369 - INFO -   Found 8 ingredients
+2025-11-12 16:51:45,381 - INFO -   Found 4 instruction steps
+2025-11-12 16:51:45,392 - INFO -   ✓ Successfully scraped: Hawaiian Butter Mochi
+2025-11-12 16:51:45,392 - INFO - 
+======================================================================
+2025-11-12 16:51:45,392 - INFO - Scraping Complete - Summary
+2025-11-12 16:51:45,392 - INFO - ======================================================================
+2025-11-12 16:51:45,392 - INFO - Total recipes attempted: 1
+2025-11-12 16:51:45,392 - INFO - Successfully scraped: 1
+2025-11-12 16:51:45,393 - INFO - Failed: 0
+2025-11-12 16:51:45,393 - INFO - ======================================================================
+2025-11-12 16:51:45,393 - INFO - 
+✓ Data saved to recipes_data.json
+2025-11-12 16:51:45,393 - INFO -   Total recipes: 1
+2025-11-12 16:51:45,393 - INFO - 
+======================================================================
+2025-11-12 16:51:45,393 - INFO - Statistics
+2025-11-12 16:51:45,394 - INFO - ======================================================================
+2025-11-12 16:51:45,394 - INFO - Total recipes: 1
+2025-11-12 16:51:45,394 - INFO - Average ingredients per recipe: 8.0
+2025-11-12 16:51:45,394 - INFO - Average instruction steps: 4.0
+2025-11-12 16:51:45,394 - INFO - Recipes with time info: 0
+2025-11-12 16:51:45,394 - INFO - ======================================================================
+2025-11-12 16:54:54,936 - INFO - ======================================================================
+2025-11-12 16:54:54,936 - INFO - ChefBot Recipe Scraper - Starting
+2025-11-12 16:54:54,936 - INFO - ======================================================================
+2025-11-12 16:54:54,937 - INFO - Fetching category page: https://www.allrecipes.com/recipes/79/desserts/
+2025-11-12 16:54:55,904 - INFO - Found 327 total links on page
+2025-11-12 16:54:55,904 - INFO - 
+DEBUG - Sample links containing '/recipe/':
+2025-11-12 16:54:55,904 - INFO -   https://www.allrecipes.com/recipe/84857/ono-butter-mochi/
+2025-11-12 16:54:55,904 - INFO - Total links with '/recipe/': 1
+
+2025-11-12 16:54:55,905 - INFO - Successfully extracted 1 recipe URLs
+2025-11-12 16:54:55,905 - INFO - Sample URLs:
+2025-11-12 16:54:55,905 - INFO -   - https://www.allrecipes.com/recipe/84857/ono-butter-mochi/
+2025-11-12 16:54:55,905 - INFO - 
+Found 1 recipes to scrape
+2025-11-12 16:54:55,905 - INFO - ======================================================================
+2025-11-12 16:54:55,905 - INFO - 
+[1/1] Processing recipe...
+2025-11-12 16:54:55,905 - INFO - Scraping: https://www.allrecipes.com/recipe/84857/ono-butter-mochi/
+2025-11-12 16:54:56,511 - INFO -   Title: Hawaiian Butter Mochi
+2025-11-12 16:54:56,533 - INFO -   Found 8 ingredients
+2025-11-12 16:54:56,540 - INFO -   Found 4 instruction steps
+2025-11-12 16:54:56,552 - INFO -   ✓ Successfully scraped: Hawaiian Butter Mochi
+2025-11-12 16:54:56,552 - INFO - 
+======================================================================
+2025-11-12 16:54:56,552 - INFO - Scraping Complete - Summary
+2025-11-12 16:54:56,552 - INFO - ======================================================================
+2025-11-12 16:54:56,552 - INFO - Total recipes attempted: 1
+2025-11-12 16:54:56,552 - INFO - Successfully scraped: 1
+2025-11-12 16:54:56,552 - INFO - Failed: 0
+2025-11-12 16:54:56,552 - INFO - ======================================================================
+2025-11-12 16:54:56,553 - INFO - 
+✓ Data saved to recipes_data.json
+2025-11-12 16:54:56,553 - INFO -   Total recipes: 1
+2025-11-12 16:54:56,553 - INFO - 
+======================================================================
+2025-11-12 16:54:56,553 - INFO - Statistics
+2025-11-12 16:54:56,553 - INFO - ======================================================================
+2025-11-12 16:54:56,553 - INFO - Total recipes: 1
+2025-11-12 16:54:56,553 - INFO - Average ingredients per recipe: 8.0
+2025-11-12 16:54:56,553 - INFO - Average instruction steps: 4.0
+2025-11-12 16:54:56,553 - INFO - Recipes with time info: 0
+2025-11-12 16:54:56,553 - INFO - ======================================================================
+2025-11-12 22:24:10,233 - INFO - Fetching recipe URLs from category page: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:24:11,805 - INFO - Found 5 recipe URLs
+2025-11-12 22:24:23,753 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:24:24,764 - INFO - Successfully scraped: Sushi Bake
+2025-11-12 22:25:41,076 - INFO - Starting to scrape category: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:25:41,076 - INFO - Fetching recipe URLs from category page: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:25:41,902 - INFO - Found 3 recipe URLs
+2025-11-12 22:25:41,903 - INFO - Scraping recipe 1/3: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:25:41,904 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:25:42,704 - INFO - Successfully scraped: Sushi Bake
+2025-11-12 22:25:43,205 - INFO - Scraping recipe 2/3: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:25:43,207 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:25:44,171 - INFO - Successfully scraped: Turkey Croquettes
+2025-11-12 22:25:44,672 - INFO - Scraping recipe 3/3: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:25:44,674 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:25:45,899 - INFO - Successfully scraped: Halloween Fruit Snacks
+2025-11-12 22:25:45,901 - INFO - Successfully scraped 3 recipes
+2025-11-12 22:26:43,712 - INFO - Starting to scrape category: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:26:43,712 - INFO - Fetching recipe URLs from category page: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:26:44,548 - INFO - Found 5 recipe URLs
+2025-11-12 22:26:44,549 - INFO - Scraping recipe 1/5: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:26:44,549 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:26:45,347 - INFO - Successfully scraped: Sushi Bake
+2025-11-12 22:26:46,348 - INFO - Scraping recipe 2/5: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:26:46,349 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:26:47,978 - INFO - Successfully scraped: Turkey Croquettes
+2025-11-12 22:26:48,979 - INFO - Scraping recipe 3/5: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:26:48,981 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:26:50,275 - INFO - Successfully scraped: Halloween Fruit Snacks
+2025-11-12 22:26:51,276 - INFO - Scraping recipe 4/5: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-12 22:26:51,278 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-12 22:26:52,230 - INFO - Successfully scraped: Easy Butternut Squash Ravioli
+2025-11-12 22:26:53,231 - INFO - Scraping recipe 5/5: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-12 22:26:53,233 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-12 22:26:54,200 - INFO - Successfully scraped: Tempura Batter
+2025-11-12 22:26:54,201 - INFO - Successfully scraped 5 recipes
+2025-11-12 22:26:54,202 - INFO - Saved 5 recipes to scraped_recipes.json
+2025-11-12 22:34:34,841 - INFO - Starting to scrape category: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:34:34,841 - INFO - Fetching recipe URLs from category page: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:34:36,872 - INFO - Found 5 recipe URLs
+2025-11-12 22:34:36,873 - INFO - Scraping recipe 1/5: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:34:36,873 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:34:39,146 - INFO - Successfully scraped: Sushi Bake
+2025-11-12 22:34:39,947 - INFO - Scraping recipe 2/5: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:34:39,949 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:34:42,910 - INFO - Successfully scraped: Turkey Croquettes
+2025-11-12 22:34:43,711 - INFO - Scraping recipe 3/5: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:34:43,713 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:34:46,655 - INFO - Successfully scraped: Halloween Fruit Snacks
+2025-11-12 22:34:47,456 - INFO - Scraping recipe 4/5: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-12 22:34:47,458 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-12 22:34:49,504 - INFO - Successfully scraped: Easy Butternut Squash Ravioli
+2025-11-12 22:34:50,305 - INFO - Scraping recipe 5/5: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-12 22:34:50,307 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-12 22:34:52,144 - INFO - Successfully scraped: Tempura Batter
+2025-11-12 22:34:52,145 - INFO - Successfully scraped 5 recipes
+2025-11-12 22:37:42,018 - INFO - Starting to scrape category: https://www.allrecipes.com/recipes/201/meat-and-poultry/chicken/
+2025-11-12 22:37:42,018 - INFO - Fetching recipe URLs from category page: https://www.allrecipes.com/recipes/201/meat-and-poultry/chicken/
+2025-11-12 22:37:42,979 - INFO - Found 1 recipe URLs
+2025-11-12 22:37:42,980 - INFO - Scraping recipe 1/1: https://www.allrecipes.com/recipe/275590/marry-me-chicken/
+2025-11-12 22:37:42,981 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/275590/marry-me-chicken/
+2025-11-12 22:37:44,279 - INFO - Successfully scraped: Marry Me Chicken
+2025-11-12 22:37:44,280 - INFO - Successfully scraped 1 recipes
+2025-11-12 22:37:44,281 - INFO - Saved 1 recipes to chicken_recipes.json
+2025-11-12 22:43:36,624 - INFO - Starting to scrape category: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:43:36,624 - INFO - Fetching recipe URLs from category page: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:43:37,754 - INFO - Found 5 recipe URLs
+2025-11-12 22:43:37,755 - INFO - Scraping recipe 1/5: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:43:37,755 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:43:38,693 - INFO - Successfully scraped: Sushi Bake
+2025-11-12 22:43:39,694 - INFO - Scraping recipe 2/5: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:43:39,696 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:43:40,774 - INFO - Successfully scraped: Turkey Croquettes
+2025-11-12 22:43:41,775 - INFO - Scraping recipe 3/5: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:43:41,776 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:43:44,860 - INFO - Successfully scraped: Halloween Fruit Snacks
+2025-11-12 22:43:45,861 - INFO - Scraping recipe 4/5: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-12 22:43:45,863 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-12 22:43:47,639 - INFO - Successfully scraped: Easy Butternut Squash Ravioli
+2025-11-12 22:43:48,640 - INFO - Scraping recipe 5/5: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-12 22:43:48,642 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-12 22:43:50,324 - INFO - Successfully scraped: Tempura Batter
+2025-11-12 22:43:50,325 - INFO - Successfully scraped 5 recipes
+2025-11-12 22:43:50,326 - INFO - Saved 5 recipes to scraped_recipes.json
+2025-11-12 22:47:30,200 - INFO - Starting to scrape category: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:47:30,201 - INFO - Fetching recipe URLs from category page: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:47:31,626 - INFO - Found 5 recipe URLs
+2025-11-12 22:47:31,628 - INFO - Scraping recipe 1/5: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:47:31,628 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:47:34,216 - INFO - Successfully scraped: Sushi Bake
+2025-11-12 22:47:35,217 - INFO - Scraping recipe 2/5: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:47:35,218 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:47:36,218 - INFO - Successfully scraped: Turkey Croquettes
+2025-11-12 22:47:37,219 - INFO - Scraping recipe 3/5: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:47:37,221 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:47:37,938 - INFO - Successfully scraped: Halloween Fruit Snacks
+2025-11-12 22:47:38,939 - INFO - Scraping recipe 4/5: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-12 22:47:38,941 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-12 22:47:39,857 - INFO - Successfully scraped: Easy Butternut Squash Ravioli
+2025-11-12 22:47:40,859 - INFO - Scraping recipe 5/5: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-12 22:47:40,859 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-12 22:47:42,770 - INFO - Successfully scraped: Tempura Batter
+2025-11-12 22:47:42,771 - INFO - Successfully scraped 5 recipes
+2025-11-12 22:47:42,772 - INFO - Saved 5 recipes to scraped_recipes.json
+2025-11-12 22:51:38,805 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:51:39,644 - INFO - Successfully scraped: Sushi Bake
+2025-11-12 22:54:37,303 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:54:38,463 - INFO - Successfully scraped: Turkey Croquettes
+2025-11-12 22:54:56,207 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:54:57,124 - INFO - Successfully scraped: Sushi Bake
+2025-11-12 22:54:57,126 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:54:57,936 - INFO - Successfully scraped: Turkey Croquettes
+2025-11-12 22:54:57,938 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-12 22:54:58,746 - INFO - Successfully scraped: Easy Butternut Squash Ravioli
+2025-11-12 22:55:26,276 - INFO - Starting to scrape category: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:55:26,277 - INFO - Fetching recipe URLs from category page: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:55:27,042 - INFO - Found 5 recipe URLs
+2025-11-12 22:55:27,043 - INFO - Scraping recipe 1/5: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:55:27,044 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:55:27,847 - INFO - Successfully scraped: Sushi Bake
+2025-11-12 22:55:28,349 - INFO - Scraping recipe 2/5: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:55:28,349 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:55:29,171 - INFO - Successfully scraped: Turkey Croquettes
+2025-11-12 22:55:29,673 - INFO - Scraping recipe 3/5: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:55:29,673 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:55:30,662 - INFO - Successfully scraped: Halloween Fruit Snacks
+2025-11-12 22:55:31,163 - INFO - Scraping recipe 4/5: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-12 22:55:31,164 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-12 22:55:32,954 - INFO - Successfully scraped: Easy Butternut Squash Ravioli
+2025-11-12 22:55:33,456 - INFO - Scraping recipe 5/5: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-12 22:55:33,457 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-12 22:55:35,443 - INFO - Successfully scraped: Tempura Batter
+2025-11-12 22:55:35,445 - INFO - Successfully scraped 5 recipes
+2025-11-12 22:55:35,445 - INFO - Saved 5 recipes to recipes_with_times.json
+2025-11-12 22:55:56,264 - INFO - Starting to scrape category: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:55:56,264 - INFO - Fetching recipe URLs from category page: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-12 22:55:57,171 - INFO - Found 5 recipe URLs
+2025-11-12 22:55:57,172 - INFO - Scraping recipe 1/5: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:55:57,172 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-12 22:55:59,725 - INFO - Successfully scraped: Sushi Bake
+2025-11-12 22:56:00,727 - INFO - Scraping recipe 2/5: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:56:00,727 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-12 22:56:02,153 - INFO - Successfully scraped: Turkey Croquettes
+2025-11-12 22:56:03,155 - INFO - Scraping recipe 3/5: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:56:03,155 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-12 22:56:04,574 - INFO - Successfully scraped: Halloween Fruit Snacks
+2025-11-12 22:56:05,575 - INFO - Scraping recipe 4/5: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-12 22:56:05,576 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-12 22:56:06,695 - INFO - Successfully scraped: Easy Butternut Squash Ravioli
+2025-11-12 22:56:07,696 - INFO - Scraping recipe 5/5: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-12 22:56:07,698 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-12 22:56:08,639 - INFO - Successfully scraped: Tempura Batter
+2025-11-12 22:56:08,640 - INFO - Successfully scraped 5 recipes
+2025-11-12 22:56:08,641 - INFO - Saved 5 recipes to scraped_recipes.json
+2025-11-13 10:18:53,669 - INFO - Starting to scrape category: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-13 10:18:53,670 - INFO - Fetching recipe URLs from category page: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-13 10:18:54,514 - INFO - Found 5 recipe URLs
+2025-11-13 10:18:54,515 - INFO - Scraping recipe 1/5: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-13 10:18:54,515 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-13 10:18:55,210 - INFO - Successfully scraped: Sushi Bake
+2025-11-13 10:18:56,211 - INFO - Scraping recipe 2/5: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-13 10:18:56,212 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-13 10:18:57,041 - INFO - Successfully scraped: Turkey Croquettes
+2025-11-13 10:18:58,042 - INFO - Scraping recipe 3/5: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-13 10:18:58,043 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-13 10:18:59,023 - INFO - Successfully scraped: Halloween Fruit Snacks
+2025-11-13 10:19:00,024 - INFO - Scraping recipe 4/5: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-13 10:19:00,025 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-13 10:19:00,943 - INFO - Successfully scraped: Easy Butternut Squash Ravioli
+2025-11-13 10:19:01,944 - INFO - Scraping recipe 5/5: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-13 10:19:01,946 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-13 10:19:02,840 - INFO - Successfully scraped: Tempura Batter
+2025-11-13 10:19:02,842 - INFO - Successfully scraped 5 recipes
+2025-11-13 10:19:02,843 - INFO - Saved 5 recipes to scraped_recipes.json
+2025-11-13 10:22:20,059 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/282836/buffalo-chicken-baked-ziti/
+2025-11-13 10:22:21,125 - INFO - Successfully scraped: Buffalo Chicken Baked Ziti
+2025-11-13 10:22:58,746 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/282836/buffalo-chicken-baked-ziti/
+2025-11-13 10:23:00,131 - INFO - Successfully scraped: Buffalo Chicken Baked Ziti
+2025-11-13 10:23:19,144 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-13 10:23:20,252 - INFO - Successfully scraped: Sushi Bake
+2025-11-13 10:23:20,254 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-13 10:23:21,183 - INFO - Successfully scraped: Turkey Croquettes
+2025-11-13 10:23:35,218 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/282836/buffalo-chicken-baked-ziti/
+2025-11-13 10:23:36,434 - INFO - Successfully scraped: Buffalo Chicken Baked Ziti
+2025-11-13 10:24:22,075 - INFO - Starting to scrape category: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-13 10:24:22,076 - INFO - Fetching recipe URLs from category page: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-13 10:24:24,097 - INFO - Found 5 recipe URLs
+2025-11-13 10:24:24,098 - INFO - Scraping recipe 1/5: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-13 10:24:24,099 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-13 10:24:25,083 - INFO - Successfully scraped: Sushi Bake
+2025-11-13 10:24:26,085 - INFO - Scraping recipe 2/5: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-13 10:24:26,086 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-13 10:24:27,193 - INFO - Successfully scraped: Turkey Croquettes
+2025-11-13 10:24:28,196 - INFO - Scraping recipe 3/5: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-13 10:24:28,197 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-13 10:24:29,231 - INFO - Successfully scraped: Halloween Fruit Snacks
+2025-11-13 10:24:30,233 - INFO - Scraping recipe 4/5: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-13 10:24:30,234 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-13 10:24:31,303 - INFO - Successfully scraped: Easy Butternut Squash Ravioli
+2025-11-13 10:24:32,304 - INFO - Scraping recipe 5/5: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-13 10:24:32,305 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-13 10:24:33,212 - INFO - Successfully scraped: Tempura Batter
+2025-11-13 10:24:33,215 - INFO - Successfully scraped 5 recipes
+2025-11-13 10:24:33,216 - INFO - Saved 5 recipes to scraped_recipes.json
+2025-11-13 10:25:21,807 - INFO - Starting to scrape category: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-13 10:25:21,807 - INFO - Fetching recipe URLs from category page: https://www.allrecipes.com/recipes/76/appetizers-and-snacks/
+2025-11-13 10:25:22,754 - INFO - Found 5 recipe URLs
+2025-11-13 10:25:22,756 - INFO - Scraping recipe 1/5: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-13 10:25:22,756 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/270635/sushi-bake/
+2025-11-13 10:25:23,849 - INFO - Successfully scraped: Sushi Bake
+2025-11-13 10:25:24,851 - INFO - Scraping recipe 2/5: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-13 10:25:24,852 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/244764/turkey-croquettes/
+2025-11-13 10:25:26,933 - INFO - Successfully scraped: Turkey Croquettes
+2025-11-13 10:25:27,934 - INFO - Scraping recipe 3/5: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-13 10:25:27,935 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/266033/halloween-fruit-snacks/
+2025-11-13 10:25:29,352 - INFO - Successfully scraped: Halloween Fruit Snacks
+2025-11-13 10:25:30,353 - INFO - Scraping recipe 4/5: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-13 10:25:30,354 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/219174/easy-butternut-squash-ravioli/
+2025-11-13 10:25:31,438 - INFO - Successfully scraped: Easy Butternut Squash Ravioli
+2025-11-13 10:25:32,439 - INFO - Scraping recipe 5/5: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-13 10:25:32,441 - INFO - Scraping recipe: https://www.allrecipes.com/recipe/236822/tempura-batter/
+2025-11-13 10:25:33,842 - INFO - Successfully scraped: Tempura Batter
+2025-11-13 10:25:33,843 - INFO - Successfully scraped 5 recipes
+2025-11-13 10:25:33,844 - INFO - Saved 5 recipes to scraped_recipes.json
